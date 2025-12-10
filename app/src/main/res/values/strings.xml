@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AS4</string>
+    //fragment personal Data
+    <string name ="titulo_personal_data">¡BIENVENID@!</string>
+
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+
+    <string name="botonRegistrar">REGISTRAR</string>
+
+
+    //fragment summary
+
+    <string name ="texto1Summary">Nombre de usuario:</string>
+    <string name ="texto2Summary">Fecha de nacimiento:</string>
+    <string name ="texto3Summary">Deportes seleccionados:</string>
+    <string name ="texto4Summary">Cuota mensual:</string>
+
+
+
+
+</resources>
